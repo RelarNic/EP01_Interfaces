@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style/styles.css">
+    <title>Mochileros sin fronteras</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <!--- Título del sitio y navegación principal -->
+            <h1 class="site-name">Mochileros sin fronteras</h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Experiencias</a></li>
+                    <li><a href="#">Consejos</a></li>
+                    <li><a href="#">Foro</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+            <!--- Logo y selector de idioma -->
+            <div class = "logo-lang">
+                <img src="images/logo.png" alt="Logo de Mochileros" class="logo">
+                <select class="language" aria-label="Seleccionar idioma">
+                    <option value="es">ES</option>
+                   <option value="en">EN</option>
+                    <option value="fr">FR</option>
+                </select>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="contenido-principal">
+            <div class="bloque-superior">
+                <div class="texto-bloque-superior">
+                    <p>Comparte y descubre viajes mochileros de larga distancia</p>
+                </div>
+                <div class="carrousel">
+                    <div class="carrousel-left-arrow">&lt;</div>
+                    <div class="paquetes-grid">
+                        <article class="paquete-Individual">
+                            <img src="images/pack-vietnam.jpg" alt="Pack Vietnam & Cambodia">
+                            <h2>Pack Suerte asistido</h2>
+                            <p>Vietnam & Cambodia, buses, hostales y guia de visado</p>
+                            <p class="price"> 600€</p>
+                            <a href="compra.html" class="buy-button">Comprar</a>
+                        </article>
+                        <article class="pack-card">
+                            <img src="images/pack-peru.jpg" alt="Pack Trekking en Perú">
+                            <h2>Pack Aventura Andina</h2>
+                            <p>Trekking en Perú, hostales y transporte local</p>
+                            <p class="price">€750</p>
+                            <a href="compra.html" class="buy-button">Comprar</a>
+                        </article>
+                        <article class="pack-card">
+                            <img src="images/pack-tanzania.jpg" alt="Pack Safari en Tanzania">
+                            <h2>Pack Safari Africano</h2>
+                            <p>Safari en Tanzania, visados y guías incluidos</p>
+                            <p class="price">€900</p>
+                            <a href="compra.html" class="buy-button">Comprar</a>
+                        </article>
+                    </div>
+                    <div class="carrousel-right-arrow">&gt;</div>
+                </div>
+            </div>
+            <div class="bloque-Inferior">
+                <h2>Explora nuestras categorías</h2>
+                <div class="experiencias-grid">
+                    <article class="experiencia-card">
+                        <img src="images/hostel-kalmandi.jpg" alt="Hostel en Kalimandi">
+                        <h3>Hostel en Kalimandi</h3>
+                        <a href="registro.html" class="view-more">Ver más</a>
+                        <a href="registro.html" class="like-icon">❤️</a>
+                    </article>
+                    <article class="experiencia-card">
+                        <img src="images/sudamerica-mochilera.jpg" alt="Sudamérica Mochilera">
+                        <h3>Sudamérica Mochilera</h3>
+                        <a href="registro.html" class="view-more">Ver más</a>
+                        <a href="registro.html" class="like-icon">❤️</a>
+                    </article>
+                    <article class="experiencia-card">
+                        <img src="images/trekking-peru.jpg" alt="Trekking en Perú">
+                        <h3>Trekking en Perú</h3>
+                        <a href="registro.html" class="view-more">Ver más</a>
+                        <a href="registro.html" class="like-icon">❤️</a>
+                    </article>
+                    <article class="experiencia-card">
+                        <img src="images/hostel-kalmandi.jpg" alt="Hostel en Kalimandi">
+                        <h3>Hostel en Kalimandi</h3>
+                        <a href="registro.html" class="view-more">Ver más</a>
+                        <a href="registro.html" class="like-icon">❤️</a>
+                    </article>
+                    <article class="experiencia-card">
+                        <img src="images/hostel-kalmandi.jpg" alt="Hostel en Kalimandi">
+                        <h3>Hostel en Kalimandi</h3>
+                        <a href="registro.html" class="view-more">Ver más</a>
+                        <a href="registro.html" class="like-icon">❤️</a>
+                    </article>
+                    <article class="experiencia-card">
+                        <img src="images/hostel-kalmandi.jpg" alt="Hostel en Kalimandi">
+                        <h3>Hostel en Kalimandi</h3>
+                        <a href="registro.html" class="view-more">Ver más</a>
+                        <a href="registro.html" class="like-icon">❤️</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <aside class="sidebar">
+            <form action="perfil.html" method="get" class="login-form">
+                <label for="username">Usuario</label>
+                <input type="text" id="username" name="username" required>
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" required>
+                <label>
+                    <input type="checkbox" name="remember"> Recordar credenciales
+                </label>
+                <button type="submit">Iniciar sesión</button>
+            </form>
+            <a href="registro.html" class="register-button">Registrar</a>
+            <section class="top-destinos">
+                <h3>Top destinos mochileros</h3>
+                <ul>
+                    <li><a href="#">Tailandia</a></li>
+                    <li><a href="#">Bolivia</a></li>
+                    <li><a href="#">Nepal</a></li>
+                    <li><a href="#">África</a></li>
+                    <li><a href="#">Oceanía</a></li>
+                </ul>
+            </section>
+            <section class="consejos-rapidos">
+                <h3>Consejos rápidos</h3>
+                <ul>
+                    <li><a href="#">Empacar ligero</a></li>
+                    <li><a href="#">Seguridad en el camino</a></li>
+                    <li><a href="#">Presupuesto diario</a></li>
+                </ul>
+            </section>
+        </aside>
+    </main>
+    <!-- Footer con tres partes -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2025 Mochileros sin fronteras</p>
+            <ul class="footer-links">
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Términos de servicio</a></li>
+                <li><a href="#">Ayuda</a></li>
+            </ul>
+            <div class="social-media">
+                <a href="#" aria-label="Facebook"><img src="images/facebook-icon.png" alt="Facebook"></a>
+                <a href="#" aria-label="Twitter"><img src="images/twitter-icon.png" alt="Twitter"></a>
+                <a href="#" aria-label="Instagram"><img src="images/instagram-icon.png" alt="Instagram"></a>
+            </div>
+            <form class="newsletter-form">
+                <input type="email" id="newsletter-email" name="newsletter-email" placeholder="Tu email" required>
+                <button type="submit">Suscribirse</button>
+            </form>
+        </div>
+    </footer>
+
+</body>
+</html> 
+
+
+
